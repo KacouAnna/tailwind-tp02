@@ -1,0 +1,26 @@
+J'ai utilisé dans ce tp, les classes suivantes:
+
+- w-full : pour que mon élément prenne toute la largeur 
+- w-35 : Pour la taille de l'élément
+- hover:grayscale = Pour que l'image devienne grise au toucher
+- h-70 pour la hauteur
+- m-4, m-8= Pour la marge
+- p-2 = Pour le padding
+- mt-14 = pour la marge en haut
+- bg-gradient-to-r from-cyan-200 from-10% via- sky-400 via via-30% to-blue-600 to-90% : Pour mon dégradé 
+- text-center : pour centrer le textes
+- text-blue-600 : pour la couleur du texte
+- text-9xl, text-2xl, text-5xl, text-lg= Pour agrandir le texte
+- font-bold = Pour que mon texte soit bien gras
+- flex pour aligner mes éléments
+- flex-col = Pour aligner mes éléments en colonnes
+- items-center justify-center = Pour centrer mes éléments
+- gap-5, gap-4 = Pour espacer mes éléments
+- italic = Pour mettre mon texte en italique
+- first-letter:text-7xl, first-letter:font-bold = Pour modifier la première lettre
+- underline = Pour souligne mon texte
+- font-[Times_New_Roman] = Pour utiliser la police Times New Roman (c'est une classe personnalisée)
+- border-2 = Pour épaissir les bordures
+- border-gray-200 : Pour mettre une couleur à la bordure
+- rounded-lg : Pour arrondir la bordure
+- line-clamp-1 = Pour que mon texte soit tronquer après une ligne
